@@ -1,0 +1,22 @@
+[
+  {
+    "topic": "horario_funcionamento",
+    "keywords": ["horário", "horas", "funciona", "aberto", "abre", "fecha", "atendimento"],
+    "content": "Nossa loja funciona de Segunda a Sexta, das 9h às 18h. Aos Sábados, funcionamos das 9h às 13h. Não abrimos aos Domingos."
+  },
+  {
+    "topic": "produtos_servicos",
+    "keywords": ["produtos", "serviços", "vende", "tipos", "lista", "opções"],
+    "content": "Nossos principais produtos são: Robôs Domésticos (modelo A e B), Assistentes de Programação (Júnior e Sênior) e Consultoria em Automação."
+  },
+  {
+    "topic": "formas_pagamento",
+    "keywords": ["pagamento", "pagar", "pix", "cartão", "dinheiro", "aceita"],
+    "content": "Aceitamos as seguintes formas de pagamento: PIX, Cartão de Crédito (em até 12x) e Cartão de Débito. Não aceitamos dinheiro em espécie."
+  },
+  {
+    "topic": "localizacao",
+    "keywords": ["endereço", "local", "onde", "fica", "localização", "visitar"],
+    "content": "Nossa sede fica em Lauro de Freitas, Bahia, mas não temos loja física para atendimento ao público. Todas as nossas vendas e consultorias são feitas online."
+  }
+]

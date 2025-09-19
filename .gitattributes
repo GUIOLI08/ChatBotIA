@@ -1,2 +1,4 @@
-# Auto detect text files and perform LF normalization
-* text=auto
+node_modules/
+.wwebjs_cache/
+session_data/
+conversation_history.json
